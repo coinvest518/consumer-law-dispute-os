@@ -1,0 +1,8 @@
+# Secrets — never commit these
+service-account-key.json
+*-firebase-adminsdk-*.json
+.env
+.env.*
+# Deps / local
+node_modules/
+.DS_Store

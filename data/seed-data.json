@@ -1,0 +1,1058 @@
+{
+  "meta": {
+    "source": "Consumer Law — Suing Debt Collectors Pro Se (Database)",
+    "spreadsheet_id": "1-0jHhfL9Fd8r7tozipLqqaJ2potHkkPObd-Ds5__474",
+    "generated_at": "2026-12-04T18:20:11.080120+00:00",
+    "generated_from": "build-consumer-law-sheet.py lists (VIDEOS, CASES, CLAIMS, DEFINITIONS, CFPB, STATUTES, README, LITIGATION, BLUEPRINT)",
+    "counts": {
+      "videos": 9,
+      "cases": 24,
+      "claims": 8,
+      "definitions": 12,
+      "cfpb_actions": 12,
+      "statutes": 17,
+      "litigation_claims": 12,
+      "pleading_blueprint": 8
+    }
+  },
+  "videos": [
+    {
+      "id": "A1",
+      "creator": "Brian Ponder — Black, NY-licensed attorney",
+      "title": "How to Sue a Debt Collector Pro Se Under the FDCPA",
+      "url": "https://www.youtube.com/watch?v=Sr2pUF8cj9Q",
+      "length_views": "1:47:19; 6.3K views; 4y ago",
+      "documents_shown": "Thumbnail shows document/letter background; description stresses 'keeping the letters and records that prove it' and what a complaint must allege",
+      "key_tactic": "4 steps: (1) identify the violation, (2) demand letter + CFPB complaint, (3) sue in small claims court, (4) settle / prepare for trial; stay out of federal court; FDCPA gives consumers their own cause of action"
+    },
+    {
+      "id": "A2",
+      "creator": "Budget Friendly Babe — Black woman creator; 'I am not an attorney'",
+      "title": "How To Win A Lawsuit Against A Debt Collector / I Won Without A Lawyer Here's How",
+      "url": "https://www.youtube.com/watch?v=NTsmUezvGrM",
+      "length_views": "13:33; 1.1K views; 3y ago",
+      "documents_shown": "Thumbnail names LVNV–Resurgent–Midland Credit–CACH; description names Midland, Portfolio Recovery, LVNV, Cache LLC, IC Systems",
+      "key_tactic": "Answer the lawsuit and show up — 'the worst thing you can do is not show up to court or submit an answer'; junk debt buyers buy defaulted accounts 'for pennies on the dollar' and must be made to prove the case"
+    },
+    {
+      "id": "A3",
+      "creator": "Pro Se Tempestt | Litigation Strategist — Black woman creator",
+      "title": "How I Sued A Debt Collector For Texting Me",
+      "url": "https://www.youtube.com/watch?v=jRYgWuAoh7k",
+      "length_views": "19:16; 416 views; 1y ago",
+      "documents_shown": "Thumbnail shows creator holding a phone with a text message; collector texted her and 'didn't include something called the Mini-Miranda' warning",
+      "key_tactic": "A collection text missing the Mini-Miranda / required §1692e(11) disclosure is itself an FDCPA violation; preserve text screenshots as the exhibit"
+    },
+    {
+      "id": "A4",
+      "creator": "Brian Parker — KillDebt & ParkerGPT (attorney, FL/MI bars)",
+      "title": "How a Pro Se Defendant Beat U.S. Bank in a $30,000 Debt Collection Case",
+      "url": "https://www.youtube.com/watch?v=A-yp0pXBVds",
+      "length_views": "40 min; 4.6K views; 10mo ago",
+      "documents_shown": "Description/chapters: the Complaint, Burden Of Proof, Requests To Admit, Judgment Day; case built on the creditor's own documents and errors",
+      "key_tactic": "Expose the lack of a signed contract; force the court to apply the burden of proof correctly; use Requests to Admit; result: $30,000 dismissal + counterclaim against U.S. Bank"
+    },
+    {
+      "id": "A5",
+      "creator": "Brian Parker — KillDebt & ParkerGPT",
+      "title": "See How A Debt Collector Sued This Debtor And Regretted It",
+      "url": "https://www.youtube.com/watch?v=ftrIsJoFtjo",
+      "length_views": "~19 min (chapters to 17:08+)",
+      "documents_shown": "Chapters: Standing Argument, Document Problems, Court Hearing, Discovery Pressure, Case Collapse",
+      "key_tactic": "Challenge the chain of ownership / standing; use discovery pressure; debt-buyer suit dismissed with prejudice"
+    },
+    {
+      "id": "A6",
+      "creator": "Alabama Consumer Protection Lawyers",
+      "title": "Sue the debt buyer after you beat them in collection case",
+      "url": "https://www.youtube.com/watch?v=XDVj22bKjhg",
+      "length_views": "18 min; 2.9K views; 5y ago",
+      "documents_shown": "Description names Cavalry, Jefferson Capital, LVNV, Midland, Portfolio",
+      "key_tactic": "After winning the collection case by judgment, sue the debt buyer — turn a defence win into an affirmative FDCPA/FCRA claim"
+    },
+    {
+      "id": "A7",
+      "creator": "Haseeb Hussain, founder Haseeb Legal (FCRA attorney; NOT presented as a Black creator)",
+      "title": "Consumer Law Attorney Haseeb Hussain Reveals Hidden Credit Repair Strategies! (Credit Repair Cloud interview)",
+      "url": "https://www.youtube.com/watch?v=Qm6QREJZfQE",
+      "length_views": "Interview; via Credit Repair Cloud, updated 2024-01-23",
+      "documents_shown": "Interview format; discusses real FCRA cases against Equifax/Experian/TransUnion; timestamps: debt-collection letters (23:17), common violations (25:58), 'The Debt Collectors Actually Owe You!' (28:42), settlement sizes (33:13)",
+      "key_tactic": "Sue the bureaus weekly under FCRA; sue collectors and TCPA callers; the 'UNO reverse card' — the collector pays you; filed/resolved 'hundreds' of claims vs the three bureaus"
+    },
+    {
+      "id": "A8",
+      "creator": "Alabama Consumer Protection Lawyers",
+      "title": "Case Decision: FDCPA — Debt collectors TEXTING can violate the FDCPA for missing required disclosures",
+      "url": "NO URL CAPTURED — search YouTube for exact title + channel (do not guess)",
+      "length_views": "7:22; 2.3K views; 3y ago",
+      "documents_shown": "Thumbnail is a text slide: 'Collector VIOLATES FDCPA by failing to include certain disclosures required under the FDCPA when texting'",
+      "key_tactic": "Text messages are FDCPA 'communications'; missing validation/Mini-Miranda disclosures in a text = violation"
+    },
+    {
+      "id": "A9",
+      "creator": "Brian Parker — KillDebt & ParkerGPT",
+      "title": "This Is How to Get Out of a Default Judgment",
+      "url": "https://www.buzzsprout.com/2178479/episodes/20144594-this-is-how-to-get-out-of-a-default-judgment (podcast page for the same video)",
+      "length_views": "~19 min (chapters to 17:20)",
+      "documents_shown": "Real case: client sued and defaulted twice in a county she never lived in; garnishment discovered it",
+      "key_tactic": "Three kinds of defaults; move fast on a void judgment; turn the tables with FDCPA + FCRA counterclaims; 'Who You Can Sue'"
+    }
+  ],
+  "cases": [
+    {
+      "topic": "e-OSCAR",
+      "case": "Cushman v. Trans Union Corp., 115 F.3d 220",
+      "court_year": "3d Cir. 1997",
+      "holding": "A reinvestigation 'must consist of something more than merely parroting information received from other sources' (at 225); a reinvestigation that 'merely shifts the burden back to the consumer and the credit grantor cannot fulfill the obligations contemplated by the statute.'",
+      "why_it_matters": "Foundational 'parroting' quote — cite it in every §1681i complaint. Bureau must sometimes verify the accuracy of its original source.",
+      "source": "https://static.case.law/f3d/115/case-pdfs/0220-01.pdf",
+      "id": "cushman-v-trans-union-corp-115-f-3d-220"
+    },
+    {
+      "topic": "e-OSCAR",
+      "case": "Johnson v. MBNA America Bank, N.A., 357 F.3d 426",
+      "court_year": "4th Cir. 2004",
+      "holding": "Furnisher under §1681s-2(b)(1) must conduct a reasonable investigation. MBNA received ACDVs stating Johnson was only an authorized user, checked only its computerized Customer Information System, never consulted underlying documents. Jury: $90,300 actual damages; affirmed.",
+      "why_it_matters": "Proves a furnisher cannot just re-check its own screen; the ACDV + the furnisher's own admission it never looked at documents = the case.",
+      "source": "https://www2.epic.org/privacy/fcra/03-1235.pdf",
+      "id": "johnson-v-mbna-america-bank-n-a-357-f-3d-426"
+    },
+    {
+      "topic": "e-OSCAR",
+      "case": "Hinkle v. Midland Credit Management, Inc., 827 F.3d 1295",
+      "court_year": "11th Cir. 2016",
+      "holding": "Debt-buyer furnisher that bought 'junk debt' with no account-level documentation and 'verified' by comparing its own electronic records failed the reasonableness test; reversed summary judgment for Midland. 'Whether the furnisher behaved reasonably will turn on whether the furnisher acquired sufficient evidence to support the conclusion that the information was true'; a furnisher cannot shift its burden to the consumer.",
+      "why_it_matters": "The asymmetry case: the buyer with the thinnest records has the highest duty to go get documents; a 'not mine' dispute demands more than a computer match.",
+      "source": "https://www.jdsupra.com/legalnews/eleventh-circuit-weighs-in-on-the-fcra-57294/",
+      "id": "hinkle-v-midland-credit-management-inc-827-f-3d-1295"
+    },
+    {
+      "topic": "e-OSCAR",
+      "case": "Gorman v. Wolpoff & Abramson, LLP, 584 F.3d 1147",
+      "court_year": "9th Cir. 2009",
+      "holding": "'Any investigation under §1681s-2(b)(1)(A) must be reasonable' — a jury question; merely reviewing information previously provided by the creditor is not a reasonable investigation; failure to report a dispute can be actionable; private action exists only under §1681s-2(b), not (a).",
+      "why_it_matters": "Pairs with Hinkle: collector-as-furnisher cannot rubber-stamp the creditor's file.",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fcra/23_Gorman_v_Wolpoff.md",
+      "id": "gorman-v-wolpoff-abramson-llp-584-f-3d-1147"
+    },
+    {
+      "topic": "e-OSCAR",
+      "case": "Dixon-Rollins v. Trans Union, LLC, No. 09-cv-00646",
+      "court_year": "E.D. Pa. 2010",
+      "holding": "'The burden to conduct the reinvestigation is on the credit reporting agency. It cannot be shifted back to the consumer' (citing Cushman). Jury verdict for plaintiff upheld (negligent + willful §1681i violation).",
+      "why_it_matters": "One-sentence burden quote for a complaint / opposition to summary judgment.",
+      "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_09-cv-00646/pdf/USCOURTS-paed-2_09-cv-00646-1.pdf",
+      "id": "dixon-rollins-v-trans-union-llc-no-09-cv-00646"
+    },
+    {
+      "topic": "e-OSCAR (background)",
+      "case": "CFPB, Key Dimensions and Processes in the U.S. Credit Reporting System (Dec. 2012)",
+      "court_year": "CFPB study",
+      "holding": "Bureaus maintain files on ~200m adults, ~10,000 furnishers; ~8m consumers disputed 32–38m items in 2011; disputes reduced to 1–2 of 29 reason codes, free text in only ~25% of transmissions; ~85% of account disputes routed via e-OSCAR.",
+      "why_it_matters": "The factual foundation for 'the system is automated': your detailed letter arrived as a 2-digit code. CFPB withdrew its 2022 Circular 2022-07 on reasonable investigation in May 2025 — the statute did not change.",
+      "source": "https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf",
+      "id": "cfpb-key-dimensions-and-processes-in-the-u-s-credit-reporting-system-dec-2012"
+    },
+    {
+      "topic": "Inquiries",
+      "case": "Pinson v. JPMorgan Chase Bank, N.A., 942 F.3d 1200",
+      "court_year": "11th Cir. 2019",
+      "holding": "~20 inquiries allegedly to pull reports for litigation purposes — litigation is not a permissible purpose under §1681b; 11th Cir. reversed dismissal in part. Willful violation: $100–$1,000 statutory + punitive + fees (§1681n).",
+      "why_it_matters": "Cleanest 'unauthorized inquiry' precedent: the inquiries section of the report names the puller and date — the exhibit proves itself.",
+      "source": "https://thekimlawfirmllc.com/jp-morgan-violated-the-fcra-by-pulling-credit-reports-for-litigation/",
+      "id": "pinson-v-jpmorgan-chase-bank-n-a-942-f-3d-1200"
+    },
+    {
+      "topic": "Inquiries",
+      "case": "Weitz v. Wagner, No. 07-cv-1106",
+      "court_year": "E.D.N.Y. 2009 (bench trial)",
+      "holding": "Finance manager had a colleague at another dealership pull plaintiff's report without plaintiff's specific consent, to work out a small-claims amount — impermissible-purpose fact pattern tried to judgment.",
+      "why_it_matters": "Shows even a single pull, by a non-creditor, without consent can be litigated; consent must be specific, not a stale general permission.",
+      "source": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-2_07-cv-01106/pdf/USCOURTS-nyed-2_07-cv-01106-2.pdf",
+      "id": "weitz-v-wagner-no-07-cv-1106"
+    },
+    {
+      "topic": "Inquiries",
+      "case": "Daniel v. Goodyear Tire/CBSD; Citibank, N.A., No. 18-1136",
+      "court_year": "6th Cir. 2018",
+      "holding": "Pro-se plaintiff's impermissible-purpose claim dismissed: alleging only 'I did not apply for credit/employment/insurance' was conclusory and did not plead a willful violation.",
+      "why_it_matters": "CAUTION: plead facts (no account, no application, no relationship, dates, inquiry codes), not conclusions — or the claim dies on 12(b)(6).",
+      "source": "https://www.consumerfinancialserviceslawmonitor.com/wp-content/uploads/sites/501/2018/10/Daniel-v.-Goodyear-Tire-CBSD-2018-U.S.-App.-LEXIS-29345.pdf",
+      "id": "daniel-v-goodyear-tire-cbsd-citibank-n-a-no-18-1136"
+    },
+    {
+      "topic": "Charge-offs",
+      "case": "Artemov v. TransUnion, LLC, 20-cv-1892",
+      "court_year": "E.D.N.Y. 2020",
+      "holding": "Charge-off, per Black's Law Dictionary: '[t]o treat (an account receivable) as a loss or expense because payment is unlikely; to treat as a bad debt.' Charging off 'is a business practice where a creditor writes off a debt and no longer considers the account balance an asset for accounting purposes'; banks must charge off debt past due >180 days.",
+      "why_it_matters": "Court-adopted definition to quote verbatim in a dispute/suit.",
+      "source": "https://case-law.vlex.com/vid/artemov-v-transunion-llc-891202955",
+      "id": "artemov-v-transunion-llc-20-cv-1892"
+    },
+    {
+      "topic": "Charge-offs",
+      "case": "Nelson (charge-off) — 'an internal charge-off is only a corporate accounting mechanism and does not extinguish a debt'",
+      "court_year": "State appellate, via static.case.law",
+      "holding": "Charge-off ≠ forgiveness; the debt survives as a legal obligation and can be collected/sold/sued on unless forgiven in writing, settled, discharged in bankruptcy or time-barred.",
+      "why_it_matters": "Corrects the common pro-se error of arguing 'charged off = I don't owe it' — that argument loses; the winning argument is about how it is reported (balance, DOFD, disputed status).",
+      "source": "https://static.case.law/so3d/113/case-pdfs/0503-01.pdf",
+      "id": "nelson-charge-off-an-internal-charge-off-is-only-a-corporate-accounting-mechanism-and-does-not-extinguish-a-debt"
+    },
+    {
+      "topic": "Charge-offs",
+      "case": "Santander CFPB order — re-aging via wrong Date of First Delinquency",
+      "court_year": "CFPB 2020",
+      "holding": "23m+ instances of DOFD set equal to the current reporting date, restarting the 7-year clock.",
+      "why_it_matters": "The charge-off reporting abuse with a regulator-proved scale.",
+      "source": "https://www.consumerfinance.gov/enforcement/actions/santander-consumer-usa-inc-2020/",
+      "id": "santander-cfpb-order-re-aging-via-wrong-date-of-first-delinquency"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Heintz v. Jenkins, 514 U.S. 291",
+      "court_year": "U.S. Supreme Court 1995 (9-0)",
+      "holding": "Lawyers who regularly collect consumer debts are 'debt collectors' — litigation activity is covered.",
+      "why_it_matters": "Collection attorneys cannot hide behind 'we're just litigating'.",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fdcpa/fdcpa_10_FDCPA_Case_Law_SCOTUS.md",
+      "id": "heintz-v-jenkins-514-u-s-291"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Jerman v. Carlisle, McNellie, Rini, Kramer & Ulrich LPA, 559 U.S. 573",
+      "court_year": "U.S. Supreme Court 2010 (7-2)",
+      "holding": "Bona fide error defence, §1692k(c), does NOT excuse a mistake of law / misreading the FDCPA.",
+      "why_it_matters": "Kills the collector's 'we misread the statute' defence.",
+      "source": "https://www.law.cornell.edu/supct/pdf/08-1200P.ZO",
+      "id": "jerman-v-carlisle-mcnellie-rini-kramer-ulrich-lpa-559-u-s-573"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Chaudhry v. Gallerizzo, 174 F.3d 394, 406",
+      "court_year": "4th Cir. 1999",
+      "holding": "Verification 'involves nothing more than the debt collector confirming in writing that the amount being demanded is what the creditor is claiming is owed; the debt collector is not required to keep detailed files.'",
+      "why_it_matters": "COUNTERPOINT — the low bar. Do not build a case on 'they didn't send the signed contract under §1692g'; build it on no verification mailed, or collection continuing after a timely written dispute.",
+      "source": "https://en.wikipedia.org/wiki/Debt_validation",
+      "id": "chaudhry-v-gallerizzo-174-f-3d-394-406"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Walton v. EOS CCA, No. 17-3040",
+      "court_year": "7th Cir. 2018",
+      "holding": "Collector need only verify its notice matched the creditor's description (name/address/last-4 SSN); it need not contact the creditor to confirm underlying accuracy.",
+      "why_it_matters": "Same counterpoint, with the Webster's definition of 'verification' quoted in Definitions.",
+      "source": "http://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2018/D03-21/C:17-3040:J:Barrett:aut:T:fnOp:N:2126666:S:0",
+      "id": "walton-v-eos-cca-no-17-3040"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Hernandez v. Williams, Zinman & Parham P.C.",
+      "court_year": "9th Cir. (published)",
+      "holding": "Each debt collector must send its own §1692g validation notice within 5 days of its initial communication, even if a prior collector already sent one.",
+      "why_it_matters": "A second/third collector that never sends a validation notice is a clean, document-proved violation.",
+      "source": "https://www.jdsupra.com/post/contentViewerEmbed.aspx?fid=4c129f09-ec61-48c5-ac74-93935104bd0c",
+      "id": "hernandez-v-williams-zinman-parham-p-c"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Henson v. Santander Consumer USA Inc., 582 U.S. 79",
+      "court_year": "U.S. Supreme Court 2017",
+      "holding": "A debt buyer that buys debt for itself and collects for itself is NOT a 'debt collector' under the FDCPA.",
+      "why_it_matters": "LIMIT: FDCPA claims fail against pure debt buyers suing on their own accounts — use FCRA furnisher claims / state law instead.",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fdcpa/fdcpa_10_FDCPA_Case_Law_SCOTUS.md",
+      "id": "henson-v-santander-consumer-usa-inc-582-u-s-79"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Midland Funding, LLC v. Johnson, 581 U.S. 224",
+      "court_year": "U.S. Supreme Court 2017 (5-3)",
+      "holding": "Filing an obviously time-barred proof of claim in Chapter 13 is NOT an FDCPA violation.",
+      "why_it_matters": "Do not conflate bankruptcy proofs of claim with state-court suits on time-barred debt.",
+      "source": "SCOTUS FDCPA case file (same as Heintz/Henson above)",
+      "id": "midland-funding-llc-v-johnson-581-u-s-224"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Marx v. General Revenue Corp., 568 U.S. 371; Rotkiske v. Klemm, 589 U.S. 8",
+      "court_year": "U.S. Supreme Court 2013; 2019",
+      "holding": "Prevailing FDCPA defendants can recover routine costs (FRCP 54(d)) without a bad-faith finding; no discovery rule — FDCPA 1-year SOL (§1692k(d)) runs from the violation.",
+      "why_it_matters": "Calendar risk: file within 1 year of the violation, and know a loss can cost you the other side's costs.",
+      "source": "SCOTUS FDCPA case file (same as Heintz/Henson above)",
+      "id": "marx-v-general-revenue-corp-568-u-s-371-rotkiske-v-klemm-589-u-s-8"
+    },
+    {
+      "topic": "FDCPA",
+      "case": "Texting / §1692c(c) pro-se case, D. Md. Aug. 12, 2026 (Orrick InfoBytes summary)",
+      "court_year": "D. Md. 2026",
+      "holding": "Court denied a collector's motion to dismiss a pro-se FDCPA claim: text messages are 'communications'; follow-up texts after a cease-communication notice plausibly violated §1692c(c), even without a fresh payment demand.",
+      "why_it_matters": "Direct support for Video A3 (Tempestt): texts count, and a post-cease text is actionable.",
+      "source": "https://infobytes.orrick.com/2026-09-04/court-denies-debt-collectors-motion-to-dismiss-fdcpa-claim-holding-that-texts-constitute-communications/",
+      "id": "texting-1692c-c-pro-se-case-d-md-aug-12-2026-orrick-infobytes-summary"
+    },
+    {
+      "topic": "Contract / Standing",
+      "case": "LVNV Funding LLC v. Sengillo",
+      "court_year": "N.Y. Sup. Ct. 2018",
+      "holding": "Debt buyer alleged chain Credit One Bank → FNBM → Sherman Originator III → Sherman Originator → LVNV (all Nov. 14, 2016). On defendant's summary-judgment motion (lack of standing), plaintiff had to submit admissible evidence establishing the original creditor assigned its interest in defendant's debt to plaintiff.",
+      "why_it_matters": "The template demand: a bill of sale that does not list your account, and a data sheet that is inadmissible hearsay, do not prove standing.",
+      "source": "https://caselaw.findlaw.com/court/ny-supreme-court/1936595.html",
+      "id": "lvnv-funding-llc-v-sengillo"
+    },
+    {
+      "topic": "Contract / Standing",
+      "case": "Mora v. LVNV Funding LLC, No. 18-CV-6703",
+      "court_year": "W.D.N.Y. 2019",
+      "holding": "LVNV's state-court collection suit was dismissed on summary judgment because it could not prove standing with admissible evidence — but Mora's follow-on FDCPA suit alleging LVNV misrepresented ownership (§§1692e, 1692f) was dismissed under Rule 12(b)(6).",
+      "why_it_matters": "CAUTION: winning the collection case ≠ winning an FDCPA case. The FDCPA claim needs its own false statement, not just 'they couldn't prove it in the other case'.",
+      "source": "https://hallapproved.com/ny/cases/federal/district/2019/9894799/",
+      "id": "mora-v-lvnv-funding-llc-no-18-cv-6703"
+    },
+    {
+      "topic": "Contract / Standing",
+      "case": "TransUnion LLC v. Ramirez, 594 U.S. 413",
+      "court_year": "U.S. Supreme Court 2021 (5-4)",
+      "holding": "Only 1,853 of 8,185 class members whose reports were actually sent to third parties had Article III standing for the §1681e(b) claim; undistributed inaccurate information = no concrete injury; bare procedural violations = no standing.",
+      "why_it_matters": "Federal-court standing hurdle for every FCRA plaintiff: plead and prove dissemination / concrete harm (denial, higher rate, emotional harm tied to dissemination) — or file in state court where Article III does not apply.",
+      "source": "https://www.jdsupra.com/legalnews/supreme-court-decides-transunion-llc-v-6329765/",
+      "id": "transunion-llc-v-ramirez-594-u-s-413"
+    }
+  ],
+  "claims": [
+    {
+      "rank": 1,
+      "claim": "Unauthorized inquiry — no permissible purpose",
+      "statute": "FCRA §1681b(a), (f); liability §§1681n / 1681o",
+      "elements": "(1) Defendant obtained/used a consumer report on plaintiff; (2) for a purpose not listed in §1681b(a); (3) negligent or willful.",
+      "evidence": "Credit report 'Inquiries' section showing defendant's name + date; proof of no account/application/relationship (no application, no signed authorization, account closed/never opened, debt already paid); defendant's own answer identifying its purpose (e.g. litigation — Pinson).",
+      "why_illegal": "§1681b: a CRA 'may furnish a consumer report under the following circumstances and no other'. Pulling a report without a listed purpose invades the privacy the FCRA protects.",
+      "id": "1"
+    },
+    {
+      "rank": 2,
+      "claim": "Failure to mark account as disputed",
+      "statute": "FCRA §§1681s-2(a)(3) + (b)(1)(E); Saunders",
+      "elements": "(1) Consumer disputed the account (directly to furnisher and/or via CRA); (2) furnisher kept reporting it without a 'disputed' / 'consumer disputes' notation; (3) omission was materially misleading.",
+      "evidence": "Dispute letter (certified-mail receipt) + bureau's §1681i notice to furnisher + post-dispute credit reports from all 3 bureaus showing no dispute notation + furnisher's Metro 2 / ACDV response.",
+      "why_illegal": "A report that omits a known bona-fide dispute is incomplete/inaccurate; Saunders affirmed $1,000 statutory + $80,000 punitive for willful failure to flag.",
+      "id": "2"
+    },
+    {
+      "rank": 3,
+      "claim": "No reasonable investigation — e-OSCAR rubber-stamp (bureau)",
+      "statute": "FCRA §1681i(a); §§1681n/o",
+      "elements": "(1) Written dispute to CRA; (2) CRA failed to conduct a reasonable reinvestigation within 30 days; (3) information was inaccurate / unverifiable and not deleted/corrected; (4) damages.",
+      "evidence": "Dispute letter + certified receipt + CRA's 'verified' response + the ACDV/e-OSCAR record (discovery) showing only a 2-digit code was sent and no documents forwarded; consumer's supporting documents that the CRA never reviewed.",
+      "why_illegal": "§1681i requires a 'reasonable reinvestigation' — Cushman: more than 'merely parroting' the furnisher.",
+      "id": "3"
+    },
+    {
+      "rank": 4,
+      "claim": "No reasonable investigation — furnisher rubber-stamp",
+      "statute": "FCRA §1681s-2(b)(1)(A)–(E)",
+      "elements": "(1) CRA notified furnisher of the dispute (§1681i(a)(2)); (2) furnisher's investigation was unreasonable; (3) furnisher reported the item as 'verified' without sufficient evidence.",
+      "evidence": "CRA dispute + ACDV notice to furnisher + furnisher's response (verified in minutes / same-day, no documents requested) + furnisher's admission in discovery it never obtained account-level docs it could have demanded (Hinkle); consumer's 'not mine' dispute.",
+      "why_illegal": "§1681s-2(b) imposes a private right of action only after CRA notice; a furnisher that verifies from its own derivative electronic file has not investigated.",
+      "id": "4"
+    },
+    {
+      "rank": 5,
+      "claim": "Collecting without validation / no validation notice",
+      "statute": "FDCPA §1692g(a)–(b); Reg. F 12 C.F.R. §1006.34",
+      "elements": "(a) No notice: collector's initial communication was not followed within 5 days by the written §1692g(a) notice (amount, creditor, 30-day dispute rights). (b) Continued collection: consumer disputed in writing within 30 days and collector kept collecting before mailing verification.",
+      "evidence": "The collector's first letter/text/call log + calendar (no §1692g notice within 5 days); consumer's timely written dispute (certified mail) + collector's subsequent letters/calls/credit reporting before any verification was mailed.",
+      "why_illegal": "§1692g(a) mandates the notice; §1692g(b) mandates 'cease collection… until the debt collector obtains verification… and a copy… is mailed'. LIMIT: Chaudhry/Walton — 'verification' itself is a low bar; the winning fact is no verification or no pause, not 'verification was thin'.",
+      "id": "5"
+    },
+    {
+      "rank": 6,
+      "claim": "Re-aging a charge-off",
+      "statute": "FCRA §§1681c(a)(4), 1681c(c), 1681s-2(a)(5) + (b); 1681i",
+      "elements": "(1) Date of First Delinquency (DOFD) is X; (2) furnisher/bureau reports a later DOFD / date of last activity, extending the 7-year reporting period; (3) after a dispute, defendant failed to correct it.",
+      "evidence": "Original delinquency proof (statements showing first missed payment never cured) + credit reports over time showing the DOFD moving forward / equalling the current update date + dispute + 'verified' response. Santander template: DOFD = Date of Account Information.",
+      "why_illegal": "§1681c(a)(4) bars reporting a charged-off/collection account more than 7 years after the DOFD (+180 days); §1681s-2(a)(5) requires the furnisher to report the DOFD. LIMIT: §1681s-2(a) has no private action — plead it through §1681s-2(b) after CRA notice and §1681i against the bureau.",
+      "id": "6"
+    },
+    {
+      "rank": 7,
+      "claim": "Collecting a debt with no contract / assignment proof (defence + counterclaim)",
+      "statute": "State contract law; FDCPA §§1692e(2)(A), 1692e(5), 1692e(10), 1692f(1)",
+      "elements": "In defence: collector, as plaintiff, must prove (1) a contract between consumer and original creditor, (2) assignment of this account to it, (3) the amount. As a counterclaim: collector represented it owned the debt / could obtain judgment while knowing it lacked proof.",
+      "evidence": "Discovery demands: signed agreement, complete chain of assignment with account schedule listing your account number, bill of sale, payment history; collector's affidavit (robo-signed? no personal knowledge?).",
+      "why_illegal": "A plaintiff without standing / without proof of assignment cannot obtain judgment (Sengillo); suing while misrepresenting ownership can violate §1692e. LIMIT: Mora — merely losing the collection case does not itself prove an FDCPA violation; and Henson — a debt buyer collecting its own purchased debt may not be an FDCPA 'debt collector' at all.",
+      "id": "7"
+    },
+    {
+      "rank": 8,
+      "claim": "Continued contact after cease-communication / text without Mini-Miranda",
+      "statute": "FDCPA §§1692c(c), 1692e(11); Reg. F",
+      "elements": "(1) Consumer notified collector in writing to cease communication; (2) collector contacted consumer again for a reason other than confirming cessation / notifying of a specific action; or a text/communication omitted the §1692e(11) Mini-Miranda disclosure.",
+      "evidence": "Cease letter (certified mail) + dated screenshots of subsequent texts/calls + the text itself showing no Mini-Miranda / validation disclosure.",
+      "why_illegal": "§1692c(c) bars further communication after a written cease notice (with narrow exceptions); §1692e(11) requires the collector to disclose it is attempting to collect a debt. Statutory damages up to $1,000 per action (§1692k(a)(2)(A)) + actual damages + fees.",
+      "id": "8"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Charge-off",
+      "definition": "\"[t]o treat (an account receivable) as a loss or expense because payment is unlikely; to treat as a bad debt.\"",
+      "definition_type": "Black's Law Dictionary (via court)",
+      "source": "https://case-law.vlex.com/vid/artemov-v-transunion-llc-891202955 (Artemov v. TransUnion, E.D.N.Y. 2020)",
+      "how_it_applies": "Accounting entry only — 'an internal charge-off is only a corporate accounting mechanism and does not extinguish a debt' — so do not argue the debt vanished; argue about balance, DOFD and disputed status instead.",
+      "id": "charge-off"
+    },
+    {
+      "term": "Inquiry",
+      "definition": "A request by a person to a CRA for a consumer report, recorded in the report's inquiries section.",
+      "definition_type": "Statutory / practical (not a Black's quote)",
+      "source": "15 U.S.C. §1681b",
+      "how_it_applies": "The inquiry line (puller + date) is itself the exhibit for a §1681b claim; a 'hard' inquiry also lowers the score, which is concrete harm.",
+      "id": "inquiry"
+    },
+    {
+      "term": "Authorization",
+      "definition": "§1681b(a)(2) permits furnishing a report on the consumer's written instructions / authorization; §1681b(b) requires written authorization for employment reports. Consent must be specific — a stale or general permission does not cover a later pull by a different party (Weitz).",
+      "definition_type": "Statutory (not a Black's quote)",
+      "source": "15 U.S.C. §1681b",
+      "how_it_applies": "'I never authorized this puller for this purpose' is the pleading; keep the application / authorisation (or its absence) as the exhibit. Note: permissible purpose and authorization are not identical — a creditor collecting its own account may have a purpose without a fresh authorization (Daniel counter-example).",
+      "id": "authorization"
+    },
+    {
+      "term": "Extension of credit",
+      "definition": "§1681b(a)(3)(A) — a credit transaction 'involving the extension of credit to, or review or collection of an account of, the consumer'.",
+      "definition_type": "Statutory (not a Black's quote)",
+      "source": "15 U.S.C. §1681b",
+      "how_it_applies": "The hinge of §1681b: no credit transaction / no account = no (a)(3)(A) purpose. A collector that never extended credit and owns no account must point to a different listed purpose.",
+      "id": "extension-of-credit"
+    },
+    {
+      "term": "Verification",
+      "definition": "Webster's 3d (via 7th Cir.): 'the authentication of truth or accuracy by such means as facts, statements, citations, measurements, or attendant circumstances.' FDCPA case law: 'confirming in writing that the amount being demanded is what the creditor is claiming is owed' — no detailed file required.",
+      "definition_type": "Court-quoted dictionary (not Black's)",
+      "source": "Walton (7th Cir. 2018); Chaudhry, 174 F.3d at 406",
+      "how_it_applies": "Two different 'verifications': FDCPA §1692g verification is thin (do not over-claim); FCRA §1681i/§1681s-2(b) 'verification' must be the product of a reasonable investigation (thick). Conflating them loses cases.",
+      "id": "verification"
+    },
+    {
+      "term": "Furnisher",
+      "definition": "A person/entity that furnishes information about a consumer to a CRA; duties at 15 U.S.C. §1681s-2 and Reg. V, 12 C.F.R. §§1022.40–.43.",
+      "definition_type": "Statutory / regulatory (not a Black's quote)",
+      "source": "15 U.S.C. §1681s-2",
+      "how_it_applies": "Original creditors, servicers and collectors-as-furnishers are all furnishers; only the post-CRA-notice duties in §1681s-2(b) carry a private right of action.",
+      "id": "furnisher"
+    },
+    {
+      "term": "Consumer report",
+      "definition": "\"any written, oral, or other communication of any information by a consumer reporting agency bearing on a consumer's credit worthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living which is used or expected to be used… for… eligibility for credit or insurance… employment… or any other purpose authorized under section 1681b\"",
+      "definition_type": "Statutory — 15 U.S.C. §1681a(d)(1)",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2017-title15/html/USCODE-2017-title15-chap41-subchapIII-sec1681a.htm",
+      "how_it_applies": "If it is a consumer report, §§1681b, 1681e(b), 1681i all apply; if it is only a creditor's own transaction/experience (excluded by §1681a(d)(2)(A)(i)), the FCRA duties do not attach.",
+      "id": "consumer-report"
+    },
+    {
+      "term": "Permissible purpose",
+      "definition": "A CRA 'may furnish a consumer report under the following circumstances and no other' — the enumerated list in §1681b(a), incl. (a)(3)(A) (credit transaction / extension of credit / review or collection of an account).",
+      "definition_type": "Statutory — §1681b",
+      "source": "15 U.S.C. §1681b",
+      "how_it_applies": "Closed list — 'and no other'. Litigation is not on it (Pinson); curiosity, marketing and leverage are not on it.",
+      "id": "permissible-purpose"
+    },
+    {
+      "term": "Validation of debt",
+      "definition": "(a) written notice within 5 days of initial communication (amount, creditor, 30-day dispute rights); (b) on timely written dispute, collector must cease collection until it obtains verification / a judgment copy / original-creditor name-and-address and mails it to the consumer.",
+      "definition_type": "Statutory — FDCPA §1692g",
+      "source": "15 U.S.C. §1692g",
+      "how_it_applies": "The right is triggered only by a written dispute within 30 days; oral disputes do not trigger §1692g(b)'s cease-collection duty. Each new collector owes its own notice (Hernandez).",
+      "id": "validation-of-debt"
+    },
+    {
+      "term": "Assignment",
+      "definition": "\"The act by which one person transfers to another, or causes to vest in that other, the whole of the right, interest, or property which he has in any realty or personalty, in possession or in action…\"",
+      "definition_type": "Black's Law Dictionary (1910, via OpenJurist)",
+      "source": "https://openjurist.org/law-dictionary/assignment",
+      "how_it_applies": "A debt buyer must prove an assignment of your specific account — a generic bill of sale for a portfolio does not do it (Sengillo).",
+      "id": "assignment"
+    },
+    {
+      "term": "Standing",
+      "definition": "\"[a] party's right to make a legal claim or seek judicial enforcement of a duty or right.\"",
+      "definition_type": "Black's (9th ed. 2009, p. 1536; 11th ed. 2019)",
+      "source": "https://www.law.cornell.edu/constitution-conan/article-3/section-2/clause-1/overview-of-standing",
+      "how_it_applies": "Two standings: (1) the collector's standing to sue you — prove the assignment; (2) your Article III standing in federal court — concrete harm / dissemination after Ramirez.",
+      "id": "standing"
+    },
+    {
+      "term": "Reasonable investigation",
+      "definition": "An investigation that is reasonable in light of the dispute's specificity, the furnisher's status and the documentation available; 'more than merely parroting' (Cushman); 'any investigation under §1681s-2(b)(1)(A) must be reasonable' and is normally a jury question (Gorman); where the furnisher can obtain account-level documents, failing to do so can be unreasonable (Hinkle).",
+      "definition_type": "Case-law standard (not a dictionary quote)",
+      "source": "See Cases tab §B(a) sources",
+      "how_it_applies": "The standard is objective and calibrated to the dispute — a 'not mine' dispute demands underlying documents, not a computer re-check.",
+      "id": "reasonable-investigation"
+    }
+  ],
+  "cfpb_actions": [
+    {
+      "id": "E1",
+      "respondent": "Encore Capital Group, Midland Funding, Midland Credit Mgmt, Asset Acceptance Capital Corp.",
+      "date": "2015-09-09",
+      "action": "Consent order 2015-CFPB-0022",
+      "conduct": "Collected on debts known/should-have-known inaccurate or unenforceable; robo-signed affidavits; sued without documentation; time-barred suits without disclosures",
+      "money": "Up to $42m consumer refunds; $10m civil penalty; stop collecting on debts face value >$125m",
+      "source": "https://www.consumerfinance.gov/enforcement/actions/encore-capital-group-et-al/"
+    },
+    {
+      "id": "E2",
+      "respondent": "Same Encore/Midland group",
+      "date": "2020-10-16",
+      "action": "Stipulated final judgment (suit 2020-09-08, S.D. Cal. No. 3:20-cv-01750)",
+      "conduct": "Violated the 2015 order: sued without required documentation; ~425,000 letters missing time-barred-debt disclosures; conduct terms extended 5 more years",
+      "money": "$15m civil penalty; $79,308.81 redress",
+      "source": "https://www.consumerfinance.gov/enforcement/actions/encore-capital-group-et-al/"
+    },
+    {
+      "id": "E3",
+      "respondent": "Portfolio Recovery Associates, LLC",
+      "date": "2015-09-09",
+      "action": "Consent order 2015-CFPB-0023",
+      "conduct": "Bought unsubstantiated debts; sued without intent to prove; false/misleading affidavits; time-barred collection without disclosures",
+      "money": "$19m relief ($19,045,443+); $8m penalty; stop collecting ~$3m judgments",
+      "source": "https://texasdebtlaw.com/being-sued-by-portfolio-recovery-associates-in-texas/"
+    },
+    {
+      "id": "E4",
+      "respondent": "Portfolio Recovery Associates, LLC",
+      "date": "2023-04-13",
+      "action": "Stipulated final judgment — 'repeat offender' (suit 2023-03-23, E.D. Va. No. 2:23-cv-00110)",
+      "conduct": "Violated 2015 order; sued without required documentation; sued on time-barred debts; mishandled credit-reporting disputes (FDCPA/CFPA/FCRA)",
+      "money": "At least $12.18m redress; $12m penalty",
+      "source": "https://texasdebtlaw.com/being-sued-by-portfolio-recovery-associates-in-texas/"
+    },
+    {
+      "id": "E5",
+      "respondent": "EOS CCA (Massachusetts debt collector)",
+      "date": "2015-12",
+      "action": "Federal complaint + consent order",
+      "conduct": "Reported/collected old AT&T cellphone debt consumers disputed and EOS did not verify",
+      "money": "Refund at least $743,000; $1.85m penalty (total >$2.5m)",
+      "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-debt-collector-for-pursuing-disputed-and-unverified-cellphone-debts/"
+    },
+    {
+      "id": "E6",
+      "respondent": "Syndicated Office Systems, LLC d/b/a Central Financial Control (medical debt)",
+      "date": "2015-06",
+      "action": "Consent order",
+      "conduct": "Failed to respond to >13,000 credit-report disputes within 30 days; failed to send debt-validation notices; blocked consumers' debt-collection rights (FDCPA + FCRA)",
+      "money": ">$5.4m consumer relief; $500,000 penalty",
+      "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-medical-debt-collector/"
+    },
+    {
+      "id": "E7",
+      "respondent": "Santander Consumer USA Inc.",
+      "date": "2020-12-22",
+      "action": "Consent order 2020-BCFP-0027",
+      "conduct": "Jan 2016–Aug 2019: furnished data known/should-have-known inaccurate; failed to promptly correct; failed to provide Date of First Delinquency on charged-off/collection accounts; no reasonable accuracy policies (Reg. V) — 23m+ DOFD errors (35% of delinquency dates), 890,700 contradictory delinquency statuses",
+      "money": "$4,750,000 civil penalty",
+      "source": "https://www.consumerfinance.gov/enforcement/actions/santander-consumer-usa-inc-2020/"
+    },
+    {
+      "id": "E8",
+      "respondent": "Equifax + TransUnion",
+      "date": "2017-01-03",
+      "action": "Consent orders",
+      "conduct": "Deceptively marketed credit scores as the scores lenders use; 'free' scores that auto-enrolled consumers in paid subscriptions; Equifax ads blocking free annual reports (FCRA)",
+      "money": ">$17.6m restitution + $5.5m penalties (both combined)",
+      "source": "https://www.goodwinlaw.com/en/insights/blogs/2017/01/cfpb-issues-consent-order-against-equifax-and-transunion-for-deceptive-practices"
+    },
+    {
+      "id": "E9",
+      "respondent": "Experian (Experian Holdings / Experian Information Solutions / ConsumerInfo.com)",
+      "date": "2017-03-23",
+      "action": "Consent order",
+      "conduct": "Same deceptive score marketing; ads on AnnualCreditReport.com pages before free file disclosures (FCRA / Reg. V)",
+      "money": "$3m civil penalty",
+      "source": "https://www.bankersonline.com/penalty/experian-pays-3m-deceptively-marketing-scores"
+    },
+    {
+      "id": "E10",
+      "respondent": "Performant Recovery, Inc. (student-loan collector)",
+      "date": "2024-12-09",
+      "action": "Order 2024-CFPB-0016",
+      "conduct": "2015–2020: delayed FFEL loan rehabilitations past 65 days so 16% collection costs + interest were added",
+      "money": "$700,000 penalty; banned from servicing/collecting student loans; Civil Penalty Fund allocation $14,046,207 (May 30, 2025) — allocation figure via secondary summary, verify on CFPB page before using",
+      "source": "https://claimmoney.com/refunds/cfpb/performant-recovery-refund/"
+    },
+    {
+      "id": "complaints-2024",
+      "respondent": "CFPB Consumer Response Annual Report",
+      "date": "2024",
+      "action": "Complaint data",
+      "conduct": "3,187,900 total complaints; >2.7m (85%) credit/consumer reporting; ~207,800 debt collection (159,700 sent to companies)",
+      "money": "—",
+      "source": "https://files.consumerfinance.gov/f/documents/cfpb_cr-annual-report_2025-05.pdf"
+    },
+    {
+      "id": "complaints-2025",
+      "respondent": "CFPB Consumer Response Annual Report",
+      "date": "2025",
+      "action": "Complaint data",
+      "conduct": "6,635,400 total complaints; ~5.8m (88%) credit/consumer reporting; debt-collection subtotal not extracted (see 2025 report §4.2). CFPB cautioned the surge was partly driven by credit-repair companies / third parties misusing the complaint process — counts are not a measure of error rates",
+      "money": "—",
+      "source": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf"
+    }
+  ],
+  "statutes": [
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681a",
+      "what_it_does": "Definitions: consumer, consumer report (d), consumer reporting agency (f), file (g)",
+      "private_right_of_action": "— (definitions)",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2017-title15/html/USCODE-2017-title15-chap41-subchapIII-sec1681a.htm",
+      "id": "15-u-s-c-1681a"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681b",
+      "what_it_does": "Permissible purposes — CRA may furnish a report 'under the following circumstances and no other'",
+      "private_right_of_action": "Yes, via §§1681n/o",
+      "source": "https://www.casemine.com/judgement/us/59149348add7b049345a741c",
+      "id": "15-u-s-c-1681b"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681c(a)(4), (c)",
+      "what_it_does": "Obsolete information: charged-off/collection accounts generally reportable only 7 years from DOFD (+180 days)",
+      "private_right_of_action": "Yes, via §§1681n/o (against CRA)",
+      "source": "https://thekimlawfirmllc.com/santander-consumer-credit-report/",
+      "id": "15-u-s-c-1681c-a-4-c"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681e(b)",
+      "what_it_does": "CRA must follow reasonable procedures to assure maximum possible accuracy",
+      "private_right_of_action": "Yes",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fcra/25_Hinkle_v_TransUnion.md",
+      "id": "15-u-s-c-1681e-b"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681g (§609)",
+      "what_it_does": "Disclosure of file + method of verification on request",
+      "private_right_of_action": "Yes",
+      "source": "https://www.thinkforu.org/p/fcra-section-609-credit-bureau-dispute.html",
+      "id": "15-u-s-c-1681g-609"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681i (§611)",
+      "what_it_does": "Reasonable reinvestigation within 30 days (45 if consumer adds info); forward all relevant info to furnisher within 5 business days; delete unverifiable items; method of verification on request (§1681i(a)(6)(B)(iii))",
+      "private_right_of_action": "Yes",
+      "source": "https://openclassactions.com/blog/how-to-dispute-a-credit-report-error.php",
+      "id": "15-u-s-c-1681i-611"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681s-2(a) (§623(a))",
+      "what_it_does": "Furnisher duties: furnish accurate info; correct/update; report DOFD within 90 days (§1681s-2(a)(5)); include notice of dispute (§1681s-2(a)(3))",
+      "private_right_of_action": "NO private action — agency enforcement only",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fcra/07_FCRA_Furnisher_Duties.md",
+      "id": "15-u-s-c-1681s-2-a-623-a"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §1681s-2(b) (§623(b))",
+      "what_it_does": "Furnisher duties after CRA notice: investigate, review all relevant info, report results, correct/delete/block",
+      "private_right_of_action": "YES — the furnisher private claim",
+      "source": "Same as above",
+      "id": "15-u-s-c-1681s-2-b-623-b"
+    },
+    {
+      "statute": "FCRA",
+      "section": "15 U.S.C. §§1681n, 1681o, 1681p",
+      "what_it_does": "Liability: willful (actual or $100–$1,000 statutory + punitive + fees); negligent (actual + fees); SOL 2 years from discovery / 5 years from violation",
+      "private_right_of_action": "—",
+      "source": "https://legalclarity.org/how-to-sue-the-credit-bureaus-and-win-every-time/",
+      "id": "15-u-s-c-1681n-1681o-1681p"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692a",
+      "what_it_does": "Definitions: consumer, debt, debt collector (incl. attorneys who regularly collect — Heintz; excl. a buyer collecting its own purchased debt — Henson)",
+      "private_right_of_action": "—",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fdcpa/fdcpa_10_FDCPA_Case_Law_SCOTUS.md",
+      "id": "15-u-s-c-1692a"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692c",
+      "what_it_does": "Communication rules: inconvenient times (before 8am/after 9pm), third parties, cease-communication §1692c(c)",
+      "private_right_of_action": "Yes, §1692k",
+      "source": "https://www.youtube.com/shorts/k56Ej288c5M",
+      "id": "15-u-s-c-1692c"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692d",
+      "what_it_does": "Harassment / abuse prohibited",
+      "private_right_of_action": "Yes",
+      "source": "15 U.S.C. §1692 et seq. (general)",
+      "id": "15-u-s-c-1692d"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692e",
+      "what_it_does": "False / misleading representations (§1692e(2)(A) character/amount/status; §1692e(5) threat to take action that cannot legally be taken; §1692e(10) deceptive means; §1692e(11) Mini-Miranda)",
+      "private_right_of_action": "Yes",
+      "source": "https://hallapproved.com/ny/cases/federal/district/2019/9894799/",
+      "id": "15-u-s-c-1692e"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692f",
+      "what_it_does": "Unfair practices (§1692f(1) collecting an amount not authorised by agreement or law)",
+      "private_right_of_action": "Yes",
+      "source": "https://hallapproved.com/ny/cases/federal/district/2019/9894799/",
+      "id": "15-u-s-c-1692f"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692g (§809)",
+      "what_it_does": "Validation of debts: 5-day notice; cease collection on timely written dispute until verification mailed",
+      "private_right_of_action": "Yes",
+      "source": "https://github.com/gmitch1647/legal-aid-workflow/blob/HEAD/backend/knowledge_base/fdcpa/fdcpa_08_Validation_Notice.md",
+      "id": "15-u-s-c-1692g-809"
+    },
+    {
+      "statute": "FDCPA",
+      "section": "15 U.S.C. §1692k",
+      "what_it_does": "Civil liability: actual + up to $1,000 statutory per action + fees; bona fide error defence §1692k(c) (no mistakes of law — Jerman); SOL 1 year §1692k(d)",
+      "private_right_of_action": "—",
+      "source": "https://www.law.cornell.edu/supct/pdf/08-1200P.ZO",
+      "id": "15-u-s-c-1692k"
+    },
+    {
+      "statute": "Reg. F",
+      "section": "12 C.F.R. §§1006.14, 1006.34, 1006.38",
+      "what_it_does": "Call-frequency limits (7 calls / 7 days per debt); validation-notice content; dispute handling",
+      "private_right_of_action": "Via FDCPA",
+      "source": "https://www.youtube.com/shorts/k56Ej288c5M",
+      "id": "12-c-f-r-1006-14-1006-34-1006-38"
+    }
+  ],
+  "litigation_claims": [
+    {
+      "number": 1,
+      "claim": "Maximum Possible Accuracy",
+      "statute": "15 U.S.C. § 1681e(b) (Fair Credit Reporting Act)",
+      "statutory_wording": "\"Whenever a consumer reporting agency prepares a consumer report it shall follow reasonable procedures to assure maximum possible accuracy of the information concerning the individual about whom the report relates.\"",
+      "essential_elements": "(1) The consumer reporting agency (CRA) prepared and issued a credit report containing inaccurate, incomplete, or misleading information. (2) The inaccuracy is factual or mathematical (e.g., balance exceeding credit limit, contradictory status), not an unresolved legal contract dispute. (3) The CRA failed to establish or follow reasonable quality-control procedures to detect the error. (4) The CRA published/disseminated the inaccurate report to an identified third party. (5) The consumer suffered actual damages resulting from the publication.",
+      "standing_cure": "The Trap: Simply claiming a credit score dropped or an account looks bad on an internal file. The Cure: Plead that the CRA disseminated the inaccurate file to a specific third-party lender (e.g., mortgage broker, credit card issuer), which resulted in a tangible credit denial, loan preclusion (e.g., Homestead Funding), or increased interest rate.",
+      "defenses": "\"The information was technically accurate as reported by the creditor.\" | \"Automated e-OSCAR / ACDV verification complies with standard industry custom.\" | \"The consumer suffered no out-of-pocket loss.\"",
+      "rebuttal": "Point to patent facial absurdities (e.g., reporting a $1,275 charge-off balance on a card with a $375 limit). Standard computer logic algorithms should flag this automatically without human intervention. Highlight cross-bureau contradictions (e.g., Equifax reporting \"Pays As Agreed\" while Experian reports \"120 Days Past Due\").",
+      "case_law": "TransUnion LLC v. Ramirez, 594 U.S. 413 (2021); Cushman v. Trans Union Corp., 115 F.3d 220 (3d Cir. 1997); Cortez v. Trans Union, LLC, 617 F.3d 688 (3d Cir. 2010)",
+      "id": "maximum-possible-accuracy",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 2,
+      "claim": "Mandatory Reasonable Reinvestigation",
+      "statute": "15 U.S.C. § 1681i(a)",
+      "statutory_wording": "\"If the completeness or accuracy of any item of information contained in a consumer's file... is disputed by the consumer and the consumer notifies the agency... the agency shall, free of charge, conduct a reasonable reinvestigation to determine whether the disputed information is inaccurate and record the current status of the disputed information, or delete the item...\"",
+      "essential_elements": "(1) Consumer notified the CRA directly in writing of a specific factual inaccuracy. (2) Consumer provided substantive explanation or supporting documentation. (3) CRA failed to forward the consumer's documentary evidence to the furnisher within 5 business days pursuant to § 1681i(a)(2). (4) CRA failed to conduct an independent evaluation, acting as a mere \"conduit\" or \"parrot\" of automated ACDV responses. (5) CRA failed to correct or delete the item within 30 calendar days.",
+      "standing_cure": "Plead ascertainable loss of human capital and out-of-pocket costs (documented hours spent preparing disputes, mailing certified letters, purchasing postal money orders, making phone inquiries) caused by the bureau's bad-faith refusal to investigate.",
+      "defenses": "\"We forwarded an ACDV code to the furnisher and verified the balance; our statutory duty ended there.\" | \"The dispute was frivolous or repetitive under § 1681i(a)(3).\"",
+      "rebuttal": "Under Second and Third Circuit law, a credit bureau cannot act as a mere \"parrot\" of furnisher data once the consumer alerts the bureau to specific documentation. Relying exclusively on an automated 2-digit ACDV code while discarding consumer-provided contracts, court records, or receipts is unreasonable as a matter of law.",
+      "case_law": "Hines v. Equifax Information Services, LLC, 2024 WL 4135326 (E.D.N.Y. 2024); Norman v. Trans Union, LLC, 2023 WL 2904050 (E.D. Pa. 2023); Cushman v. Trans Union, 115 F.3d at 225",
+      "id": "mandatory-reasonable-reinvestigation",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 3,
+      "claim": "Method of Verification (MOV) Disclosure",
+      "statute": "15 U.S.C. § 1681i(a)(7)",
+      "statutory_wording": "\"A consumer reporting agency shall provide to a consumer a statement that the consumer may request and the agency shall provide... a description of the procedure used to determine the accuracy and completeness of the information... including the business name and address of any person contacted, and the telephone number.\"",
+      "essential_elements": "(1) CRA concluded a reinvestigation and claimed an inaccurate tradeline was \"verified.\" (2) Consumer timely submitted a written request for the Method of Verification. (3) CRA failed within 15 days to provide the specific name, physical address, and telephone number of the furnisher contact actually interviewed. (4) CRA responded with a generic, canned form letter stating generally that furnishers verify data electronically.",
+      "standing_cure": "Deprivation of statutory verification rights, coupled with continued derogatory reporting to third-party lenders. Use this count as prime evidence of willful non-compliance under 15 U.S.C. § 1681n, proving the bureau has designed an automated dispute system that intentionally conceals the absence of a genuine investigation.",
+      "defenses": "\"There is no standalone private right of action for failure to provide the MOV.\" | \"The general reinvestigation summary letter fulfilled the disclosure requirement.\"",
+      "rebuttal": "Frame the MOV failure within your broader § 1681i and § 1681n claims: it is direct proof that no human investigation ever occurred, establishing reckless disregard for consumer rights.",
+      "case_law": "15 U.S.C. § 1681i(a)(7); 15 U.S.C. § 1681n",
+      "id": "method-of-verification-mov-disclosure",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 4,
+      "claim": "Mandatory Identity Theft Blocking",
+      "statute": "15 U.S.C. § 1681c-2 & 12 C.F.R. § 1022.3",
+      "statutory_wording": "\"Except as otherwise provided in this section, a consumer reporting agency shall block the reporting of any information in the file of a consumer that the consumer identifies as information that resulted from an alleged identity theft, not later than 4 business days after the date of receipt by such agency of...\"",
+      "essential_elements": "(1) Consumer provided the 4 mandatory statutory submissions: proof of identity (e.g., driver's license, utility bill, SSN card); a sworn Identity Theft Report (an official FTC IdentityTheft.gov affidavit filed under penalty of perjury); clear identification of the fraudulent account(s) to be blocked; a statement that the transaction was not initiated by or related to the consumer. (2) CRA received the package via certified mail. (3) CRA failed to block the tradeline within 4 business days. (4) CRA did not provide written notice of refusal based on statutory exceptions (e.g., reasonable belief of consumer misrepresentation under § 1681c-2(c)).",
+      "standing_cure": "Ongoing public exposure to fraudulent tradelines, artificial credit score suppression, and active exposure to third-party debt collector harassment.",
+      "defenses": "\"The consumer did not provide a local police report.\" | \"The bureau reasonably suspected fraud by the consumer.\"",
+      "rebuttal": "Under CFPB regulations (12 C.F.R. § 1022.3(i)) and 15 U.S.C. § 1681a(q)(4), an FTC Identity Theft Report submitted under penalty of perjury satisfies the federal definition of an 'Identity Theft Report' by law. A separate local police report is not required.",
+      "case_law": "15 U.S.C. § 1681c-2; 12 C.F.R. § 1022.3",
+      "id": "mandatory-identity-theft-blocking",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 5,
+      "claim": "Unlawful Reinsertion of Previously Deleted Tradelines",
+      "statute": "15 U.S.C. § 1681i(a)(5)(B)",
+      "statutory_wording": "\"If any information is deleted from a consumer's file... the information may not be reinserted in the file by the consumer reporting agency unless the person who furnishes the information certifies that the information is complete and accurate... and the agency notifies the consumer of the reinsertion in writing not later than 5 business days...\"",
+      "essential_elements": "(1) An account was previously disputed and deleted from the consumer's file pursuant to a reinvestigation. (2) The CRA subsequently reinserted the exact same tradeline back into the consumer's file. (3) The CRA failed to obtain a prior written certification of completeness and accuracy from the furnisher. (4) The CRA failed to send the consumer the mandatory 5-day written notice of reinsertion.",
+      "standing_cure": "The sudden reappearance of the derogatory tradeline suppressed the consumer's credit score immediately prior to a planned financing transaction (e.g., mortgage pre-approval).",
+      "defenses": "\"The tradeline was only soft-deleted or suppressed temporarily during investigation, not permanently deleted.\" | \"Notice was mailed via standard first-class mail.\"",
+      "rebuttal": "Produce the prior consumer disclosure explicitly stating \"Item Deleted\" alongside a subsequent consumer disclosure showing the account active again, paired with the absence of the statutory 5-day reinsertion warning letter.",
+      "case_law": "15 U.S.C. § 1681i(a)(5)(B); 15 U.S.C. § 1681i(a)(5)(C)",
+      "id": "unlawful-reinsertion-of-previously-deleted-tradelines",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 6,
+      "claim": "Permissible Purpose & Privacy Intrusion",
+      "statute": "15 U.S.C. § 1681b",
+      "statutory_wording": "\"Subject to subsection (c), any consumer reporting agency may furnish a consumer report under the following circumstances and no other: ... In accordance with the written instructions of the consumer... or to a person which it has reason to believe intends to use the information in connection with a credit transaction...\"",
+      "essential_elements": "(1) The CRA furnished the consumer's credit report to an identified third party. (2) The consumer had no existing account, business relationship, or credit application pending with that entity. (3) The consumer never authorized the pull in writing. (4) The CRA lacked reasonable grounds to believe a statutory permissible purpose existed under § 1681e(a).",
+      "standing_cure": "Substantive Invasion of Privacy: Under Nayab v. Capital One, unauthorized access to private financial data is a concrete injury closely related to the historic common-law tort of intrusion upon seclusion. Tangible Score Impact: Hard inquiries visibly signal credit-seeking risk to lenders, lowering credit scores and triggering automated loan denial flags.",
+      "defenses": "\"The inquiry was for a promotional soft offer.\" | \"The third party certified it had a permissible purpose, which shields the CRA.\"",
+      "rebuttal": "Differentiate between soft inquiries and hard inquiries. A hard inquiry posted to the public file is an unauthorized disclosure that directly impacts creditworthiness.",
+      "case_law": "Nayab v. Capital One Bank (USA), N.A., 942 F.3d 480 (9th Cir. 2019); TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)",
+      "id": "permissible-purpose-privacy-intrusion",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 7,
+      "claim": "Furnisher Liability & Reasonable Investigation",
+      "statute": "15 U.S.C. § 1681s-2(b)",
+      "statutory_wording": "\"After receiving notice pursuant to section 1681i(a)(2) of this title of a dispute with regard to the completeness or accuracy of any information provided by a person to a consumer reporting agency, the person shall conduct an investigation with respect to the disputed information...\"",
+      "essential_elements": "(1) Consumer disputed the tradeline directly with the CRA. (2) The CRA notified the furnisher via an ACDV notification. (3) Furnisher failed to conduct a reasonable review of its own underlying records. (4) Furnisher verified the false balance back to the CRA. (5) Inaccurate information continued to be published.",
+      "standing_cure": "The Critical Pleading Trap: Never sue a furnisher under § 1681s-2(a) (duties upon direct dispute). Federal courts hold there is NO private right of action under subsection (a). You must plead that your dispute was submitted through the CRA, which triggered the CRA's notice to the furnisher under § 1681i(a)(2), thereby activating private liability under § 1681s-2(b).",
+      "defenses": "— (none stated in source)",
+      "rebuttal": "— (none stated in source)",
+      "case_law": "Chiang v. Verizon New England Inc., 595 F.3d 26 (1st Cir. 2010); Gorman v. Wolpoff & Abramson, LLP, 584 F.3d 1147 (9th Cir. 2009)",
+      "id": "furnisher-liability-reasonable-investigation",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 8,
+      "claim": "FDCPA: Failure to Cease and Desist Communication",
+      "statute": "15 U.S.C. § 1692c(c)",
+      "statutory_wording": "\"If a consumer notifies a debt collector in writing that the consumer refuses to pay a debt or that the consumer wishes the debt collector to cease further communication with the consumer, the debt collector shall not communicate further with the consumer with respect to such debt...\"",
+      "essential_elements": "(1) Defendant is a \"debt collector\" attempting to collect a consumer debt. (2) Consumer served a written notice refusing to pay or demanding all communications cease. (3) Debt collector received the notice (proven via USPS tracking). (4) Debt collector subsequently contacted the consumer (calls, letters, text messages) outside the limited statutory exceptions in § 1692c(c)(1)–(3).",
+      "standing_cure": "Telephone harassment, wasted time answering unwanted calls, cell phone minute/data costs, disruption of peace and tranquility, intrusion upon seclusion.",
+      "defenses": "\"The subsequent letter was merely to advise the consumer that collection efforts were terminated or that legal remedies were being evaluated under § 1692c(c)(2).\" | \"The notice was oral, not in writing.\"",
+      "rebuttal": "Provide the certified mail receipt proving written delivery. Review the subsequent communication: if it contains a payment demand or settlement offer, it violates the statute.",
+      "case_law": "Heintz v. Jenkins, 514 U.S. 291 (1995); 15 U.S.C. § 1692c(c)",
+      "id": "fdcpa-failure-to-cease-and-desist-communication",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 9,
+      "claim": "FDCPA: Failure to Validate Debt & Continued Collection",
+      "statute": "15 U.S.C. § 1692g(b)",
+      "statutory_wording": "\"If the consumer notifies the debt collector in writing within the thirty-day period... that the debt, or any portion thereof, is disputed... the debt collector shall cease collection of the debt, or any disputed portion thereof, until the debt collector obtains verification of the debt... and a copy of such verification... is mailed to the consumer...\"",
+      "essential_elements": "(1) Consumer submitted a written dispute/validation demand within 30 days of receiving the initial collection notice. (2) Debt collector failed to mail verification (original contract, signed agreement, complete chain of title, itemized accounting). (3) Debt collector continued collection activities (e.g., placing phone calls, mailing demand letters, or reporting the tradeline to credit bureaus) prior to mailing verification.",
+      "standing_cure": "Governing principle: Furnishing or updating an account on a consumer's credit report constitutes a collection activity. Reporting a debt while failing to validate is an actionable violation.",
+      "defenses": "— (none stated in source)",
+      "rebuttal": "— (none stated in source)",
+      "case_law": "Russell v. Equifax A.R.S., 74 F.3d 30 (2d Cir. 1996); Henson v. Santander Consumer USA Inc., 582 U.S. 79 (2017)",
+      "id": "fdcpa-failure-to-validate-debt-continued-collection",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 10,
+      "claim": "FDCPA: False Representation & Failure to Mark Disputed",
+      "statute": "15 U.S.C. § 1692e(2)(A) & § 1692e(8)",
+      "statutory_wording": "\"A debt collector may not use any false, deceptive, or misleading representation or means in connection with the collection of any debt... [including] The false representation of the character, amount, or legal status of any debt [§ 1692e(2)(A)]; Communicating or threatening to communicate to any person credit information which is known or which should be known to be false, including the failure to communicate that a disputed debt is disputed [§ 1692e(8)].\"",
+      "essential_elements": "(1) Collector reported the account to credit bureaus or demanded payment. (2) Consumer previously disputed the debt orally or in writing. (3) Collector communicated credit information to CRAs without noting that the account was \"Disputed by Consumer.\" (4) Collector demanded an amount inflated by unlawful fees or interest not authorized by contract or law.",
+      "standing_cure": "— (none stated in source)",
+      "defenses": "— (none stated in source)",
+      "rebuttal": "— (none stated in source)",
+      "case_law": "Clomon v. Jackson, 988 F.2d 1314 (2d Cir. 1993); Russell v. Equifax, 74 F.3d at 35",
+      "id": "fdcpa-false-representation-failure-to-mark-disputed",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 11,
+      "claim": "FDCPA: Harassment, Abusive Language & False Threats of Suit",
+      "statute": "15 U.S.C. § 1692d & § 1692e(5)",
+      "statutory_wording": "\"A debt collector may not engage in any conduct the natural consequence of which is to harass, oppress, or abuse any person... [§ 1692d]; The threat to take any action that cannot legally be taken or that is not intended to be taken [§ 1692e(5)].\"",
+      "essential_elements": "(1) Collector used aggressive, bullying, or abusive statements (e.g., \"pay it now or we ruin your credit\"). (2) Collector called at an excessive frequency designed to badger the consumer. (3) Collector threatened immediate litigation when no lawsuit was authorized, planned, or actually filed.",
+      "standing_cure": "— (none stated in source)",
+      "defenses": "— (none stated in source)",
+      "rebuttal": "— (none stated in source)",
+      "case_law": "Bentley v. Great Lakes Collection Bureau, 6 F.3d 60 (2d Cir. 1993); Fox v. Citicorp Credit Servs., Inc., 15 F.3d 1507 (9th Cir. 1994)",
+      "id": "fdcpa-harassment-abusive-language-false-threats-of-suit",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "number": 12,
+      "claim": "Common Law / Equity: Estoppel by Silence",
+      "statute": "Equitable doctrine, not a statute",
+      "statutory_wording": "Where a party has a legal, statutory, or commercial duty to speak, verify, or deny an assertion and intentionally remains silent knowing the other party will rely on that silence, the silent party is estopped from later asserting rights contrary to that silence.",
+      "essential_elements": "The Trap: Pleading estoppel as an independent federal tort or standalone cause of action. The Correct Use: Plead estoppel as an evidentiary bar and proof of bad faith. When a debt collector or furnisher ignores a formal dispute and statutory validation demand, their silence bars them from later claiming they conducted a reasonable investigation, and establishes willful non-compliance under 15 U.S.C. § 1681n and § 1692e.",
+      "standing_cure": "— (none stated in source)",
+      "defenses": "— (none stated in source)",
+      "rebuttal": "— (none stated in source)",
+      "case_law": "In re Vebeliunas, 332 F.3d 85 (2d Cir. 2003); General Elec. Capital Corp. v. Armadora, F.F.C., 37 F.3d 41 (2d Cir. 1994)",
+      "id": "common-law-equity-estoppel-by-silence",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    }
+  ],
+  "pleading_blueprint": [
+    {
+      "requirement": "Article III Standing (Economic Harm)",
+      "dismissal_defect": "Stating generally: \"My credit score dropped and I was damaged.\"",
+      "factual_cure": "Name the specific prospective lender, the exact date of preclusion/denial, the broker's statement, and the specific tradelines that caused the denial (e.g., Homestead Funding preclusion on April 24, 2026).",
+      "case_authority": "TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)",
+      "id": "article-iii-standing-economic-harm",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "Article III Standing (Reputational Harm)",
+      "dismissal_defect": "Claiming an error exists on an internal credit file without proving anyone else saw it.",
+      "factual_cure": "Plead that the CRA published and disseminated the inaccurate, defamatory credit file to third-party creditors (defamation analogue).",
+      "case_authority": "Ramirez, 594 U.S. at 432",
+      "id": "article-iii-standing-reputational-harm",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "Article III Standing (Lost Human Capital)",
+      "dismissal_defect": "Vaguely claiming stress, anxiety, or annoyance from writing letters.",
+      "factual_cure": "Plead specific, quantifiable hours and out-of-pocket costs (e.g., 50+ hours, certified mail fees, notary fees) spent investigating and fighting bad-faith automated rejections.",
+      "case_authority": "Hines v. Equifax, 2024 WL 4135326; Norman v. Trans Union, 2023 WL 2904050",
+      "id": "article-iii-standing-lost-human-capital",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "Article III Standing (Invasion of Privacy)",
+      "dismissal_defect": "Asserting a bureau pulled a report without permissible purpose without claiming personal intrusion.",
+      "factual_cure": "Plead unauthorized access to confidential financial information akin to the historic tort of intrusion upon seclusion.",
+      "case_authority": "Nayab v. Capital One Bank, 942 F.3d 480 (9th Cir. 2019)",
+      "id": "article-iii-standing-invasion-of-privacy",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "FCRA § 1681i (Reinvestigation)",
+      "dismissal_defect": "Asserting conclusory statements: \"The bureau didn't investigate.\"",
+      "factual_cure": "Plead that the CRA maintains a uniform practice of ACDV \"parroting\" that discards consumer exhibits, fails to forward evidence under § 1681i(a)(2), and refuses to provide the Method of Verification.",
+      "case_authority": "Cushman v. Trans Union, 115 F.3d 220 (3d Cir. 1997)",
+      "id": "fcra-1681i-reinvestigation",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "FCRA § 1681c-2 (Identity Theft Block)",
+      "dismissal_defect": "Asserting: \"I notified them of identity theft and they did nothing.\"",
+      "factual_cure": "Plead exact compliance with the 4 statutory submissions: (1) proof of ID, (2) sworn FTC Identity Theft Report, (3) identified tradelines, (4) statement of non-relation.",
+      "case_authority": "15 U.S.C. § 1681c-2; 12 C.F.R. § 1022.3",
+      "id": "fcra-1681c-2-identity-theft-block",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "FCRA § 1681i(a)(5)(B) (Reinsertion)",
+      "dismissal_defect": "Claiming an account reappeared without showing it had been formally deleted.",
+      "factual_cure": "Plead the exact date of prior deletion following reinvestigation, followed by the date of reappearance without the required written 5-day notice.",
+      "case_authority": "15 U.S.C. § 1681i(a)(5)(B)",
+      "id": "fcra-1681i-a-5-b-reinsertion",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    },
+    {
+      "requirement": "FDCPA § 1692c(c) (Cease & Desist)",
+      "dismissal_defect": "Claiming collector called after being told to stop, without proving written delivery.",
+      "factual_cure": "Plead delivery of a written cease and desist via certified mail (tracking number), followed by an exact log of subsequent phone calls and payment demands.",
+      "case_authority": "15 U.S.C. § 1692c(c); Heintz v. Jenkins, 514 U.S. 291 (1995)",
+      "id": "fdcpa-1692c-c-cease-desist",
+      "source": "User-provided — Promise's Master Consumer Law Litigation & Credit Dispute Dataset (Dec 4, 2026); citations not independently re-verified"
+    }
+  ],
+  "readme": [
+    [
+      "Consumer Law — Suing Debt Collectors Pro Se (Database)"
+    ],
+    [
+      "Built 2026-12-04 from web research. This is research, not legal advice. Verify every citation before filing anything."
+    ],
+    [
+      "TABS"
+    ],
+    [
+      "Videos — 9 YouTube videos (A1–A9) on suing debt collectors pro se / FCRA / FDCPA. Prioritised: Black practitioners + videos that show real documents, filings, letters and case law on screen, not talking heads. Full videos were NOT watched end-to-end — 'documents shown' is graded from thumbnails, descriptions and chapters. Spot-check A1, A4, A5 at the chapters listed and note timestamps where a filing / credit report / letter is actually on screen."
+    ],
+    [
+      "Cases — 24 cases grouped by topic: e-OSCAR / reasonable investigation, inquiries / permissible purpose, charge-offs, FDCPA, contract / standing. Every row has a source link."
+    ],
+    [
+      "Claims — the 8 easiest claims to state and prove, ranked, each with elements + the exact evidence that proves it."
+    ],
+    [
+      "Definitions — 12 key terms. Only charge-off, assignment and standing are verbatim Black's Law Dictionary (verified); the rest are labelled statutory / case-law definitions. Do NOT relabel them 'Black's' without checking the 11th edition directly."
+    ],
+    [
+      "CFPB Actions — 10 enforcement actions + 2024/2025 complaint totals."
+    ],
+    [
+      "Statutes — 17 FCRA / FDCPA / Reg. F provisions with private-right-of-action notes."
+    ],
+    [
+      "THE ASYMMETRY ARGUMENT (use in a complaint)"
+    ],
+    [
+      "'Plaintiff cannot access Defendant's internal records, the original creditor's records, or the e-OSCAR transmission; only Defendant can. The FCRA therefore places the duty of a reasonable investigation on Defendant (§§1681i, 1681s-2(b)), and Defendant's verification from its own unverified electronic file — without obtaining the underlying account-level documents it was contractually entitled to demand — was unreasonable as a matter for the jury under Hinkle, Johnson and Cushman.'"
+    ],
+    [
+      "DAMAGES / DEADLINES CHEAT-SHEET"
+    ],
+    [
+      "FCRA willful §1681n: actual OR $100–$1,000 statutory + punitive + fees. FCRA negligent §1681o: actual + fees. FCRA SOL §1681p: 2 years from discovery / 5 years from violation."
+    ],
+    [
+      "FDCPA §1692k: actual + up to $1,000 statutory per action + fees. FDCPA SOL 1 year from violation (§1692k(d), no discovery rule — Rotkiske)."
+    ],
+    [
+      "TRAPS — READ BEFORE YOU BUILD A CASE"
+    ],
+    [
+      "FDCPA 'verification' is a LOW bar (Chaudhry; Walton) — demanding a signed contract under §1692g alone usually loses. Win on NO verification mailed, or collection CONTINUING after a timely written dispute."
+    ],
+    [
+      "A debt buyer that bought the debt for itself is NOT an FDCPA 'debt collector' (Henson) — use FCRA furnisher claims / state law instead."
+    ],
+    [
+      "FCRA standing after TransUnion v. Ramirez requires concrete harm / dissemination, not a bare procedural violation — or file in state court where Article III does not apply."
+    ],
+    [
+      "Conclusory 'I never authorized it' pleading gets dismissed (Daniel v. Goodyear) — plead facts: no account, no application, no relationship, dates, inquiry codes."
+    ],
+    [
+      "Winning a collection suit for lack of proof does not itself state an FDCPA claim (Mora v. LVNV)."
+    ],
+    [
+      "Charge-off ≠ forgiveness. The debt survives. The winning argument is about HOW it is reported (balance, DOFD, disputed status)."
+    ],
+    [
+      "§1681s-2(a) has NO private action — plead furnisher duties through §1681s-2(b) after CRA notice."
+    ],
+    [
+      "GAPS / DO NOT USE AS-IS"
+    ],
+    [
+      "Video A8 has no captured URL — search YouTube for the exact title + channel."
+    ],
+    [
+      "Performant $14,046,207 allocation is from a secondary summary — verify on the CFPB Civil Penalty Fund page before using."
+    ],
+    [
+      "2025 debt-collection complaint subtotal was not extracted — pull §4.2 of the 2025 CFPB annual report before filling that cell."
+    ],
+    [
+      "Crawford v. North American Credit Services (11th Cir. 2025) / cert. No. 25-377 is PENDING before the Supreme Court — do not cite as settled law."
+    ],
+    [
+      "No source confirmed Johnson/Saunders plaintiffs were pro se — do not claim they were. The Parker videos (A4/A5) are the verified pro-se win stories; treat them as testimonial evidence, not case citations."
+    ],
+    [
+      "CFPB 2012 study: disputes reduced to 1–2 of 29 codes, free text ~25%, ~85% via e-OSCAR."
+    ],
+    [
+      "e-OSCAR IN ONE LINE"
+    ],
+    [
+      "Your detailed dispute letter gets compressed to a 2-digit code before the furnisher ever sees it — the furnisher then 'verifies' by re-checking its own screen. That is the rubber-stamp Cushman, Johnson v. MBNA, Hinkle and Gorman all reject."
+    ]
+  ]
+}
